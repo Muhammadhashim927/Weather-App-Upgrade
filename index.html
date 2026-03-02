@@ -55,20 +55,12 @@
           console.log("Iam catch");
           console.log(error);
         });
-      // api calling
-      const cityRES = fetch(
-        `https://p2pclouds.up.railway.app/v1/learn/weather?city=${cityValue}`
-      );
-      cityRES
-        .then((data) => {
-          return data.json();
-        })
-        .then((data) => {
-          weatherRef.innerHTML = `${cityValue} Its Temprature feels like is ${data ["current"]["feelslike_c"]}`;
-        })
-        .catch((err) => {
-          console.log(err);
-        });
+
+
+
+
+
+    
     }
     
     </script>
